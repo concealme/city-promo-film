@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市文旅宣传片生成器"
+  short_description: "从城市调研与写实分镜到动态样片、原创配乐和本地 4K 成片"
+  default_prompt: "用 $city-promo-film 策划一支杭州城市宣传片，让西湖的月色落进茶盏，先给我看分镜方案。"

@@ -1,0 +1,125 @@
+{
+  "city": "城市",
+  "title": "片名",
+  "theme": "先查证本地原型和音乐，替换示例物名、轮廓、动作和配乐再制作",
+  "fps": 25,
+  "seed": 7,
+  "music": {
+    "style": "silk",
+    "bpm": 93.75,
+    "gain": 0,
+    "research": "待填写地方音乐资料、编配和来源，完成后再开启配乐"
+  },
+  "exit_zoom": {
+    "percent": 1.6,
+    "seconds": 0.8,
+    "anchor": [
+      0.5,
+      0.49537037037037035
+    ]
+  },
+  "shots": [
+    {
+      "id": "01",
+      "frames": 64,
+      "caption": "石拱桥",
+      "image": "media/01.png",
+      "profile": [
+        59,
+        54,
+        51,
+        49,
+        48,
+        49,
+        51,
+        54,
+        59
+      ],
+      "flat": 0.43,
+      "visual": "石桥的拱券特写，底沿可见水面",
+      "transition": "拱顶接小笼顶褶",
+      "effects": [
+        {
+          "type": "surface",
+          "region": [
+            0,
+            0.88,
+            1,
+            0.12
+          ],
+          "drift": 0.02
+        }
+      ],
+      "sounds": [
+        {
+          "type": "water",
+          "gain": 0.2
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "frames": 64,
+      "caption": "小笼包",
+      "profile": [
+        64,
+        57,
+        53,
+        51,
+        48,
+        51,
+        53,
+        57,
+        64
+      ],
+      "visual": "筷子提起小笼包，面皮在馅料重量下轻轻下坠，热气辅助",
+      "transition": "顶褶接杯沿",
+      "blend": 0,
+      "effects": [
+        {
+          "type": "steam",
+          "region": [
+            0.25,
+            0.32,
+            0.5,
+            0.32
+          ]
+        }
+      ],
+      "clip": "media/02.mp4"
+    },
+    {
+      "id": "03",
+      "frames": 64,
+      "caption": "茶汤",
+      "image": "media/03.png",
+      "profile": [
+        60,
+        55,
+        51,
+        49,
+        48,
+        49,
+        51,
+        55,
+        60
+      ],
+      "flat": 0.43,
+      "visual": "茶汤的涟漪",
+      "transition": "呼应桥下倒影",
+      "blend": 0,
+      "effects": [
+        {
+          "type": "ripple",
+          "region": [
+            0.1,
+            0.59,
+            0.8,
+            0.41
+          ],
+          "aspect": 0.25
+        }
+      ]
+    }
+  ]
+}

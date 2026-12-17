@@ -1,0 +1,17 @@
+.work/
+dist/
+.venv/
+.env*
+.DS_Store
+__pycache__/
+*.py[cod]
+*.dylib
+*.so
+*.o
+.cache/
+.ruff_cache/
+*.mp4
+*.wav
+*.zip
+
+/本地审片/

@@ -1,0 +1,3 @@
+target-version = "py39"
+extend-exclude = [".work", "dist"]
+src = ["skills/city-promo-film/scripts"]
