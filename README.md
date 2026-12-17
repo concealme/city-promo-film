@@ -2,7 +2,11 @@
 
 从一座城市里选出几件有辨识度的事物，用相近的轮廓、真实的动作和同一段音乐把它们连起来。这个中文 Skill 为 Codex 提供策划和分镜方法，也附带可离线运行的 Python 合成工具。
 
-![杭州《一盏湖山》六镜分镜](docs/hangzhou.jpg)
+**[▶ 下载杭州《一盏湖山》样片][hangzhou-film]** · 15.36 秒 · 1080p · MP4 · 5.7 MB
+
+[![杭州《一盏湖山》六镜分镜，点击下载有声样片](docs/hangzhou.jpg)][hangzhou-film]
+
+[hangzhou-film]: https://github.com/concealme/city-promo-film/releases/download/v1.0.0/hangzhou-v003-1080p.mp4
 
 [下载 v1.0.0](https://github.com/concealme/city-promo-film/releases/tag/v1.0.0) · [杭州完整工程](https://github.com/concealme/city-promo-film/releases/download/v1.0.0/hangzhou-v003.zip) · [制作流程](skills/city-promo-film/SKILL.md)
 
